@@ -104,17 +104,15 @@ The public SQL files are **clean reconstructions** from the original query PDF, 
 
 ## 7. Dashboard preview
 
-The Power BI report below is the v8 deliverable: **9 pages**, built from SQL outputs exported to CSV. The screenshots are genuine captures from that report, not mockups.
+The Power BI report is the v8 deliverable: **9 pages**, built from SQL outputs exported to CSV. The three screenshots below are genuine v8 captures from that report, not mockups; earlier-version screenshots were excluded so every preview matches the published PBIX.
 
-![Executive cover of the Telecom Customer Churn & Revenue Intelligence dashboard](dashboard/previews/01-executive-cover.png)
+![Early churn and revenue leak page from the v8 Power BI report](dashboard/previews/01-early-churn-revenue-leak.png)
 
-| Active-base segments | Risk tiers |
+| Risk tiers | Retention ROI model |
 |---|---|
-| ![Active-base segments](dashboard/previews/02-active-segments.png) | ![Risk tiers](dashboard/previews/03-risk-tiers.png) |
-| **Contract conversion scenario** | **CLV and revenue loss** |
-| ![Contract conversion scenario](dashboard/previews/04-contract-conversion.png) | ![CLV and revenue loss](dashboard/previews/05-clv-revenue-loss.png) |
-| **Retention ROI model** | **Low-value churn patterns** |
-| ![Retention ROI model](dashboard/previews/06-retention-roi.png) | ![Low-value churn patterns](dashboard/previews/07-low-value-churn-patterns.png) |
+| ![Risk tiers from the v8 Power BI report](dashboard/previews/03-risk-tiers.png) | ![Retention ROI model from the v8 Power BI report](dashboard/previews/06-retention-roi.png) |
+
+**Reading the screenshots:** the early-churn page shows the 56% vs 17% contrast and 139.13K monthly revenue lost. The risk page shows the Pre-Churn, Warning Zone, and Safe tiers. The ROI page displays the **25.38×** segment-level average KPI; the portfolio-level aggregate ROI is **23.90×** (modelled profit ÷ investment), as explained in the metric audit. The full nine-page report is in the PBIX.
 
 **Power BI files**
 
@@ -253,7 +251,7 @@ telecom-customer-churn-analysis/
 ├── README.md
 ├── .gitignore
 ├── dashboard/
-│   └── previews/                  # 7 genuine screenshots from the v8 PBIX
+│   └── previews/                  # 3 genuine screenshots from the v8 PBIX
 ├── powerbi/
 │   ├── Teleco_Churn_Enterprise_v8.pbix
 │   └── Teleco_Churn_Enterprise_v8.pbit

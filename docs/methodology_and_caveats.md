@@ -73,6 +73,8 @@ I loaded the original customer-level CSV and recomputed the headline numbers in 
 
 The Power BI report is preserved as the delivered artifact. During documentation QA I found a small number of narrative inconsistencies inside it (listed in the table above). They are documented here rather than silently edited out of the dashboard. The README and metric audit use the verified figures. If the report is updated later, align the dashboard copy with this table.
 
+For the public preview, I included only screenshots captured from the v8 dark-theme report (early churn, risk tiers, retention ROI). Older light-theme captures from the v6 design were excluded because they showed superseded labels and values (for example, 716 "bad customers" and 9.11 average tenure).
+
 ## 5. Privacy and publication decisions
 
 - Raw customer-level data is **not** published. The source contains customer identifiers and location fields.

@@ -1,0 +1,35 @@
+# Raw data — never commit customer-level records
+data/*.csv
+data/*.xlsx
+data/*.xls
+*.csv
+*.xlsx
+*.xls
+
+# Secrets and local configuration
+.env
+.env.*
+secrets/
+*.key
+*.pem
+*.pfx
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Power BI temporary files
+*.pbix~
+*.pbit~
+~$*.pbix
+~$*.xlsx

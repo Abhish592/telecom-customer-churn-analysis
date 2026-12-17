@@ -25,6 +25,10 @@ A telecom subscription business is losing customers early, and the dashboard sho
 
 > **Currency note:** the source data carries no currency label. The original project notes used ₹/Rs., while the IBM Telco sample is normally quoted in USD. To avoid inventing precision, this README reports amounts as **currency units** and focuses on the relative comparison.
 
+## KPI, stakeholder and product lens
+
+The [KPI reference](kpi/README.md) catalogues every verified metric with its definition, scope, evidence type, primary stakeholder, and source query. The [stakeholder map](stakeholders/README.md) shows who is accountable for each decision and what they need from the analysis. The [product analysis lens](product-analysis/README.md) separates genuine product hypotheses and experiments from what this dataset cannot prove.
+
 ---
 
 ## 1. Introduction
@@ -250,6 +254,13 @@ More detail: [docs/methodology_and_caveats.md](docs/methodology_and_caveats.md) 
 telecom-customer-churn-analysis/
 ├── README.md
 ├── .gitignore
+├── kpi/
+│   ├── README.md                  # KPI catalogue: definitions, scope, owners, sources
+│   └── kpi_summary.csv            # Machine-readable KPI register
+├── stakeholders/
+│   └── README.md                  # Accountability map, decision rights, stakeholder briefs
+├── product-analysis/
+│   └── README.md                  # Product hypotheses, instrumentation, experiment backlog
 ├── dashboard/
 │   └── previews/                  # 3 genuine screenshots from the v8 PBIX
 ├── powerbi/
@@ -275,7 +286,9 @@ telecom-customer-churn-analysis/
 
 - New to the project? Read the [methodology and caveats](docs/methodology_and_caveats.md), then open the [PBIX](powerbi/Teleco_Churn_Enterprise_v8.pbix).
 - Reviewing the analysis? Start with the [SQL guide](sql/README.md).
-- Checking a number? See the [metric audit](docs/metric_audit.md).
+- Checking a number? See the [metric audit](docs/metric_audit.md) and the [KPI reference](kpi/README.md).
+- Mapping the decision? See the [stakeholder map](stakeholders/README.md).
+- Looking for product opportunities? See the [product analysis lens](product-analysis/README.md).
 
 ---
 
